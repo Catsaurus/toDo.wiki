@@ -1,6 +1,7 @@
 Welcome to the toDo wiki!
 
 ### 1. Etapp - 26.01
+Vaja esitada(saata juhendaja emailile): 
 * Koodihalduse seadistamine
 * Prototüüp 
 * Projektiplaan

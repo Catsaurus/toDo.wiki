@@ -4,7 +4,7 @@ Welcome to the toDo wiki!
 Vaja esitada(saata juhendaja emailile): 
 * Koodihalduse seadistamine
 * Prototüüp 
-* Projektiplaan
+* [Projektiplaan](https://github.com/Catsaurus/toDo/wiki/Projektiplaan)
 
 ### 2. Etapp - 12.03
 

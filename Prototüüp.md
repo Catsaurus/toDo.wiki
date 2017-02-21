@@ -1,5 +1,6 @@
 Default page:
-![](https://drive.google.com/file/d/0B3M8T5gmJeeYWGF2RE5QZ3ZMSkU/view?usp=sharing)
+![](https://lh3.googleusercontent.com/NxOx34CHHwhlid3CKFSUFqfsW1cm_2SslB6Ylzq1f3ZODk2kAnveCMcnAXQ0HODS0WemVLhSOnTTLRo=w1600-h808)
+
 Login page:
 
 Register page:

@@ -1,5 +1,5 @@
 Welcome to the toDo wiki!
-
+Meie projekt kujutab endast toDo'de lehte, kus endale seatud ülesandeid tehes on võimalik punkte teenida ja kui midagi tegemata jätta, kaotab kasutaja punkte. Punktide eest saab endale nunnusid loomi osta ja kui palju punkte kaotada võib loom nohusse või palavikku jääda.
 ### 1. Etapp - 26.01
 Vaja esitada(saata juhendaja emailile): 
 * Koodihalduse seadistamine

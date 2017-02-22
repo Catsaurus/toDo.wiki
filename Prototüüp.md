@@ -9,6 +9,7 @@ Tasks:
 Adding new task:
 
 ![](https://cloud.githubusercontent.com/assets/9558476/23198778/9cd24268-f8d2-11e6-80bb-6e26d67ccc12.PNG)
+
 Pets:
 ![](https://cloud.githubusercontent.com/assets/9558476/23198776/9ccdd372-f8d2-11e6-97bd-7410688706e6.PNG)
 About:

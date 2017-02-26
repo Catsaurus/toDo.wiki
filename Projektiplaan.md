@@ -1,4 +1,5 @@
 Kirjeldus
+
 toDO on veebirakendus, et hallata isiklikke ülesandeid, kohustusi, harjumusi ja lisada sellele lõbus element, et motivatsiooni tõsta. Selleks tahame sinna lisada n-ö lemmikloomad, kelle eest saab hoolitseda ja kasvatada oma ülesandeid hästi täites ja kes jäävad haigemaks, kui ülesannetest viilida. Eraldi on kohustused, mis tuleb teha ära täna, järgmise nädala jooksul ja kaugemas tulevikus. 
 
 Tehnoloogiad ja kodeerimiskeeled:

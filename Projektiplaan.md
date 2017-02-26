@@ -8,7 +8,7 @@ Tehnoloogiad ja kodeerimiskeeled:
 Meeskonna ja rolli kirjeldus
 * Hiie-Helen Raju - backend, andmebaas
 * Riana Randoja - backend, mugavusfunktsionaalsused
-* Andra Rajasalu - põhifookus graafilisel poolel, backend
+* Andra Rajasalu - backend, graafika
 
 Tööülesannete jaotus 
 * Võtete jaoks vaata "[Issues](https://github.com/Catsaurus/toDo/issues)"

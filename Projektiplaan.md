@@ -1,10 +1,18 @@
+Kirjeldus
+toDO on veebirakendus, et hallata isiklikke ülesandeid, kohustusi, harjumusi ja lisada sellele lõbus element, et motivatsiooni tõsta. Selleks tahame sinna lisada n-ö lemmikloomad, kelle eest saab hoolitseda ja kasvatada oma ülesandeid hästi täites ja kes jäävad haigemaks, kui ülesannetest viilida. Eraldi on kohustused, mis tuleb teha ära täna, järgmise nädala jooksul ja kaugemas tulevikus. 
+
 Tehnoloogiad ja kodeerimiskeeled:
 * Kasutame Codeigniterit ja põhikeeled PHP, XHTML, CSS, MySQL, Javascript
 
 Meeskonna ja rolli kirjeldus
-* Hiie-Helen Raju - backend
-* Riana Randoja - backend
-* Andra Rajasalu - põhifookus graafilisel poolel
+* Hiie-Helen Raju - backend, andmebaas
+* Riana Randoja - backend, mugavusfunktsionaalsused
+* Andra Rajasalu - põhifookus graafilisel poolel, backend
 
 Tööülesannete jaotus 
-* vaata "[Issues](https://github.com/Catsaurus/toDo/issues)"
+* Võtete jaoks vaata "[Issues](https://github.com/Catsaurus/toDo/issues)"
+
+Jooksvad ülesanded igal etapil
+* Hiie - (X)HTML kehtivus, Aknasuuruste tugi, Põhifunktsionaalsus (st. kõik, mis ei ole mugavusfunktsionaalsus) töötab ka Javascriptita, Aknalaiusega arvestav CSS.
+* Andra - CSS kehtivus, Veebilehitsejate tugi, POST, GET, PUT, HEAD jt. käskude korrektne kasutamine, suhtühikute kasutamine absoluutsete asemel.
+* Riana - Kujundus, sisu ja loogika on eraldatud, Vastavus WCAG 2.0 standardile (validaator), URI-de korrektne kasutamine, Koodi dokumenteerimine.

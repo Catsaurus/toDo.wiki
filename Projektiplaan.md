@@ -17,3 +17,11 @@ Jooksvad ülesanded igal etapil
 * Hiie - (X)HTML kehtivus, Aknasuuruste tugi, Põhifunktsionaalsus (st. kõik, mis ei ole mugavusfunktsionaalsus) töötab ka Javascriptita, Aknalaiusega arvestav CSS.
 * Andra - CSS kehtivus, Veebilehitsejate tugi, POST, GET, PUT, HEAD jt. käskude korrektne kasutamine, suhtühikute kasutamine absoluutsete asemel.
 * Riana - Kujundus, sisu ja loogika on eraldatud, Vastavus WCAG 2.0 standardile (validaator), URI-de korrektne kasutamine, Koodi dokumenteerimine.
+
+Funktsionaalsused:
+Login - Hiie
+Register - Hiie
+Show tasks: today/this_week/future - Andra
+Add new task - Riana
+Petside elude arvutamine: punktid ja sellekohane info - Andra
+Settings (nt email change, delete account, ...) - Riana

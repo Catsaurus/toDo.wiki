@@ -19,9 +19,9 @@ Jooksvad ülesanded igal etapil
 * Riana - Kujundus, sisu ja loogika on eraldatud, Vastavus WCAG 2.0 standardile (validaator), URI-de korrektne kasutamine, Koodi dokumenteerimine.
 
 Funktsionaalsused:
-Login - Hiie
-Register - Hiie
-Show tasks: today/this_week/future - Andra
-Add new task - Riana
-Petside elude arvutamine: punktid ja sellekohane info - Andra
-Settings (nt email change, delete account, ...) - Riana
+* Login - Hiie
+* Register - Hiie
+* Show tasks: today/this_week/future - Andra
+* Add new task - Riana
+* Petside elude arvutamine: punktid ja sellekohane info - Andra
+* Settings (nt email change, delete account, ...) - Riana

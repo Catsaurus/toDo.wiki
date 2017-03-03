@@ -9,6 +9,8 @@ Esitatud:
 
 ### 2. Etapp - 12.03
 
+* Rakenduse ülesseadmine teskkeskkonda
+
 ### 3. Etapp - 26.03
 
 ### 4. Etapp - 09.04

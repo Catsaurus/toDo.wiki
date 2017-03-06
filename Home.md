@@ -10,6 +10,7 @@ Esitatud:
 ### 2. Etapp - 12.03
 
 * Rakenduse ülesseadmine teskkeskkonda
+* Veebilehel sisu esitamine kaardil
 
 ### 3. Etapp - 26.03
 

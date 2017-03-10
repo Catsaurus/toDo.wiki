@@ -11,7 +11,12 @@ Esitatud:
 
 * Rakenduse ülesseadmine teskkeskkonda
 * Veebilehel sisu esitamine kaardil
+* Andmete salvestamine andmebaasi
+* Andmebaasi andmete esitamine
 
+Funktsionaalsused
+ * Show tasks: today
+ * Add new task
 ### 3. Etapp - 26.03
 
 ### 4. Etapp - 09.04

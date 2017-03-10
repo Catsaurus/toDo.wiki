@@ -9,10 +9,10 @@ Esitatud:
 
 ### 2. Etapp - 12.03
 
-* Rakenduse ülesseadmine teskkeskkonda 3.5
-* Veebilehel sisu esitamine kaardil 2.5
-* Andmete salvestamine andmebaasi 1.1
-* Andmebaasi andmete esitamine 1.2
+* Rakenduse ülesseadmine teskkeskkonda (võte 3.5)
+* Veebilehel sisu esitamine kaardil (võte 2.5)
+* Andmete salvestamine andmebaasi (võte 1.1)
+* Andmebaasi andmete esitamine (võte 1.2)
 
 Funktsionaalsused
  * Show tasks: today

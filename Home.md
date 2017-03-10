@@ -10,7 +10,7 @@ Esitatud:
 ### 2. Etapp - 12.03
 
 * [Rakenduse ülesseadmine teskkeskkonda](http://todo.cs.ut.ee/) (võte 3.5)
-* Veebilehel sisu esitamine kaardil (võte 2.5)
+* [Veebilehel sisu esitamine kaardil](https://github.com/Catsaurus/toDo/blob/master/asset/javascript/Map.js#L4-L19) (võte 2.5)
 * Andmete salvestamine andmebaasi (võte 1.1)
 * Andmebaasi andmete esitamine (võte 1.2)
 

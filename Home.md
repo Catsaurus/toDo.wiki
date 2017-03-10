@@ -17,6 +17,7 @@ Esitatud:
 Funktsionaalsused
  * Show tasks: today
  * Add new task
+
 ### 3. Etapp - 26.03
 
 ### 4. Etapp - 09.04

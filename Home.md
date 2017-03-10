@@ -15,8 +15,8 @@ Esitatud:
 * Andmebaasi andmete esitamine [sql](https://github.com/Catsaurus/toDo/blob/master/application/database_structure.sql#L27-L30) ja [kasutus](https://github.com/Catsaurus/toDo/blob/master/application/models/Task_model.php#L26) (võte 1.2)
 
 Funktsionaalsused
- * Show tasks: today
- * Add new task
+ * Show tasks: today - kuvab tänaseks seatud toDo'd
+ * Add new task - toDO'de lisamine andmebaasi
 
 ### 3. Etapp - 26.03
 

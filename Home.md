@@ -14,7 +14,7 @@ Esitatud:
 * Andmete salvestamine andmebaasi [protseduur](https://github.com/Catsaurus/toDo/blob/master/application/database_structure.sql#L33-L37) ja [kood, mis seda kasutab](https://github.com/Catsaurus/toDo/blob/master/application/models/Task_model.php#L20) (võte 1.1)
 * Andmebaasi andmete esitamine [sql](https://github.com/Catsaurus/toDo/blob/master/application/database_structure.sql#L27-L30) ja [kasutus](https://github.com/Catsaurus/toDo/blob/master/application/models/Task_model.php#L26) (võte 1.2)
 * Autentimine (Facebook)  (võte 2.3)
-* AJAX kasutamine (võte 2.4)
+* [AJAX kasutamine] (https://github.com/Catsaurus/toDo/blob/master/asset/javascript/custom.js#L6-L30) (võte 2.4)
 
 Funktsionaalsused
  * Register - võimaldab uut kasutajat registreerida

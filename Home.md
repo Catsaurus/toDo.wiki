@@ -18,7 +18,7 @@ Esitatud:
 
 Funktsionaalsused
  * Register - võimaldab uut kasutajat registreerida
- * Log in - võimaldab andmebaasiga kontrollida kasutajad ja ta sisse logida
+ * Log in - võimaldab andmebaasiga kontrollida kasutajat ja ta sisse logida
  * Show tasks: today - kuvab tänaseks seatud toDo'd
  * Add new task - toDO'de lisamine andmebaasi
 

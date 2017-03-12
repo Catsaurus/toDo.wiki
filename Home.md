@@ -15,7 +15,7 @@ Esitatud:
 * Andmebaasi andmete esitamine [sql](https://github.com/Catsaurus/toDo/blob/master/application/database_structure.sql#L62-L72) ja [kasutus](https://github.com/Catsaurus/toDo/blob/master/application/models/Task_model.php#L52-L54) (võte 1.2)
 * Autentimine (Facebook)  (võte 2.3)
 * [AJAX kasutamine] (https://github.com/Catsaurus/toDo/blob/master/asset/javascript/custom.js#L6-L30) (võte 2.4)
-* [Meldimise järel näidatakse lehte, millele kasutaja soovis minna] (https://github.com/Catsaurus/toDo/blob/master/application/controllers/Login.php#L31-L37) (võte 1.8)
+* [Meldimise järel näidatakse lehte, millele kasutaja soovis minna] (https://github.com/Catsaurus/toDo/blob/master/application/controllers/Login.php#L39-L45) (võte 1.8)
 * [Autoriseerimine] (https://github.com/Catsaurus/toDo/blob/master/application/controllers/Tasks.php#L7-L15) (ainult meldinutele kättesaadav funktsionaalsus ja sisu) (võte 2.9)
 
 Funktsionaalsused

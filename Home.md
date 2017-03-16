@@ -13,7 +13,7 @@ Esitatud:
 * [Veebilehel sisu esitamine kaardil](https://github.com/Catsaurus/toDo/blob/master/asset/javascript/Map.js#L4-L19) (võte 2.5)
 * Andmete salvestamine andmebaasi [protseduur](https://github.com/Catsaurus/toDo/blob/master/application/database_structure.sql#L34-L39) ja [kood, mis seda kasutab](https://github.com/Catsaurus/toDo/blob/master/application/models/Task_model.php#L20) (võte 1.1)
 * Andmebaasi andmete esitamine [sql](https://github.com/Catsaurus/toDo/blob/master/application/database_structure.sql#L62-L72) ja [kasutus](https://github.com/Catsaurus/toDo/blob/master/application/models/Task_model.php#L52-L54) (võte 1.2)
-* [Autentimine (Facebook)] (https://github.com/Catsaurus/toDo/blob/master/application/controllers/Login.php#L59-L91) ja [uue fb kasutaja lisamine](https://github.com/Catsaurus/toDo/blob/master/application/models/User_model.php#L17-L23) (võte 2.3)
+* [Autentimine (Facebook)](https://github.com/Catsaurus/toDo/blob/master/application/controllers/Login.php#L59-L91) ja [uue fb kasutaja lisamine](https://github.com/Catsaurus/toDo/blob/master/application/models/User_model.php#L17-L23) (võte 2.3)
 * [AJAX kasutamine](https://github.com/Catsaurus/toDo/blob/master/asset/javascript/custom.js#L6-L30) (võte 2.4)
 * [Meldimise järel näidatakse lehte, millele kasutaja soovis minna](https://github.com/Catsaurus/toDo/blob/master/application/controllers/Login.php#L39-L45) (võte 1.8)
 * [Autoriseerimine](https://github.com/Catsaurus/toDo/blob/master/application/controllers/Tasks.php#L7-L15) (ainult meldinutele kättesaadav funktsionaalsus ja sisu) (võte 2.9)

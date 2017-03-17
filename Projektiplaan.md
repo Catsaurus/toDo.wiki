@@ -21,7 +21,7 @@ Jooksvad ülesanded igal etapil
 Funktsionaalsused:
 * Login - Hiie
 * Register - Hiie
-* Show tasks: today/this_week/future - Andra
+* Show tasks: today/this_week/future - Riana
 * Add new task - Riana
 * Petside elude arvutamine: punktid ja sellekohane info - Andra
 * Settings (nt email change, delete account, ...) - Riana

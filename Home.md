@@ -1,13 +1,13 @@
 Welcome to the toDo wiki!
 
 Meie projekt kujutab endast toDo'de lehte, kus endale seatud ülesandeid tehes on võimalik punkte teenida ja kui midagi tegemata jätta, kaotab kasutaja punkte. Punktide eest saab endale nunnusid loomi osta ja kui palju punkte kaotada võib loom nohusse või palavikku jääda.
-### 1. Etapp - 26.01 (Punkte saadud 11.2)
+### 1. Etapp - 26.01 (Punkte saadud 10)
 Esitatud:
 * Koodirepositoorium (See sama githubi repo) 
 * [Prototüüp](https://github.com/Catsaurus/toDo/wiki/Protot%C3%BC%C3%BCp)
 * [Projektiplaan](https://github.com/Catsaurus/toDo/wiki/Projektiplaan)
 
-### 2. Etapp - 12.03
+### 2. Etapp - 12.03 (Punkte saadud 35)
 
 * [Rakenduse ülesseadmine teskkeskkonda](http://todo.cs.ut.ee/) (võte 3.5)
 * [Veebilehel sisu esitamine kaardil](https://github.com/Catsaurus/toDo/blob/master/asset/javascript/Map.js#L4-L19) (võte 2.5)

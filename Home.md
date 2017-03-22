@@ -25,6 +25,7 @@ Funktsionaalsused
  * Add new task - toDO'de lisamine andmebaasi
 
 ### 3. Etapp - 26.03
+ * Interaktiivne ehk rakendusesisene abiinfo
 
 ### 4. Etapp - 09.04
 

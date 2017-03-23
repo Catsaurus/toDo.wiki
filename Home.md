@@ -25,7 +25,11 @@ Funktsionaalsused
  * Add new task - toDO'de lisamine andmebaasi
 
 ### 3. Etapp - 26.03
+
  * Interaktiivne ehk rakendusesisene abiinfo
+
+Funktsionaalsused
+ * Settings (emaili ja passwordi muutmine)
 
 ### 4. Etapp - 09.04
 

@@ -28,6 +28,7 @@ Funktsionaalsused
 
  * Interaktiivne ehk rakendusesisene abiinfo
  * Mitmekeelne kasutajaliides (võte 2.8) [Vahetamine](https://github.com/Catsaurus/toDo/blob/master/application/controllers/LanguageSwitcher.php), [laadimine](https://github.com/Catsaurus/toDo/blob/master/application/hooks/LanguageLoader.php) ja [nupud](https://github.com/Catsaurus/toDo/blob/master/application/views/templates/footer.php#L30-L33)
+ * Andmete surumine
 
 Funktsionaalsused
  * Settings (emaili ja passwordi muutmine)

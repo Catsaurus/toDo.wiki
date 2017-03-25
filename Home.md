@@ -26,9 +26,9 @@ Funktsionaalsused
 
 ### 3. Etapp - 26.03
 
- * Interaktiivne ehk rakendusesisene abiinfo
+ * [Interaktiivne ehk rakendusesisene abiinfo](https://github.com/Catsaurus/toDo/blob/master/application/views/pages/tasks.php#L10-L13) (võte 1.6)
  * Mitmekeelne kasutajaliides (võte 2.8) [Vahetamine](https://github.com/Catsaurus/toDo/blob/master/application/controllers/LanguageSwitcher.php), [laadimine](https://github.com/Catsaurus/toDo/blob/master/application/hooks/LanguageLoader.php) ja [nupud](https://github.com/Catsaurus/toDo/blob/master/application/views/templates/footer.php#L30-L33)
- * Andmete surumine
+ * [Andmete surumine](https://github.com/Catsaurus/toDo/blob/master/asset/javascript/longPolling.js#L2-L22) (võte 2.1)
 
 Funktsionaalsused
  * Settings (emaili ja passwordi muutmine)

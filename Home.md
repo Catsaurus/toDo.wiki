@@ -36,6 +36,7 @@ Funktsionaalsused
 
 Funktsionaalsused
  * Settings (emaili ja passwordi muutmine)
+ * Pets table in database
 
 ### 4. Etapp - 09.04
 

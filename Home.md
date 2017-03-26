@@ -33,6 +33,7 @@ Funktsionaalsused
 * [Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele](https://github.com/Catsaurus/toDo/blob/master/asset/javascript/custom.js) (võte 1.4)
  * Ajax viited ([bookmarks](https://github.com/Catsaurus/toDo/blob/master/asset/javascript/custom.js#L16-L36)) (võte 1.7)
  * Osa funktsionaalsust töötab ilma internetiühenduseta: [javascript](https://github.com/Catsaurus/toDo/blob/master/asset/javascript/custom.js#L95-L127) (võte 2.6)
+
 Funktsionaalsused
  * Settings (emaili ja passwordi muutmine)
 

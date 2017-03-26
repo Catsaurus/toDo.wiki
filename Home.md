@@ -31,7 +31,7 @@ Funktsionaalsused
  * [Andmete surumine](https://github.com/Catsaurus/toDo/blob/master/asset/javascript/longPolling.js#L2-L22) (võte 2.1)
  * Agregeeritud andmete esitamine: [SQL](https://github.com/Catsaurus/toDo/blob/master/application/database_structure.sql#L156-L170), [andmebaasist kutsumine](https://github.com/Catsaurus/toDo/blob/master/application/models/Task_model.php#L86-L91), [controller](https://github.com/Catsaurus/toDo/blob/master/application/controllers/Tasks.php#L87-L90) ja [lehel kasutamine](https://github.com/Catsaurus/toDo/blob/master/application/views/pages/tasks.php#L16) (võte 1.3)
 * [Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele](https://github.com/Catsaurus/toDo/blob/master/asset/javascript/custom.js) (võte 1.4)
- * Ajax viited (võte 1.7)
+ * Ajax viited (bookmarks) (võte 1.7)
 
 Funktsionaalsused
  * Settings (emaili ja passwordi muutmine)

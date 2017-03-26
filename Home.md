@@ -29,10 +29,10 @@ Funktsionaalsused
  * [Interaktiivne ehk rakendusesisene abiinfo](https://github.com/Catsaurus/toDo/blob/master/application/views/pages/tasks.php#L10-L13) (võte 1.6)
  * Mitmekeelne kasutajaliides (võte 2.8) [Vahetamine](https://github.com/Catsaurus/toDo/blob/master/application/controllers/LanguageSwitcher.php), [laadimine](https://github.com/Catsaurus/toDo/blob/master/application/hooks/LanguageLoader.php) ja [nupud](https://github.com/Catsaurus/toDo/blob/master/application/views/templates/footer.php#L30-L33)
  * [Andmete surumine](https://github.com/Catsaurus/toDo/blob/master/asset/javascript/longPolling.js#L2-L22) (võte 2.1)
- * Agregeeritud andmete esitamine: [SQL](https://github.com/Catsaurus/toDo/blob/master/application/database_structure.sql#L156-L170), [andmebaasist kutsumine](https://github.com/Catsaurus/toDo/blob/master/application/models/Task_model.php#L86-L91), [controller](https://github.com/Catsaurus/toDo/blob/master/application/controllers/Tasks.php#L87-L90) ja [lehel kasutamine](https://github.com/Catsaurus/toDo/blob/master/application/views/pages/tasks.php#L16) (võte 1.3)
+ * Agregeeritud andmete esitamine: [SQL](https://github.com/Catsaurus/toDo/blob/master/application/database_structure.sql#L211-L225), [andmebaasist kutsumine](https://github.com/Catsaurus/toDo/blob/master/application/models/Task_model.php#L86-L97), [controller](https://github.com/Catsaurus/toDo/blob/master/application/controllers/Tasks.php#L92-L102) ja [lehel kasutamine](https://github.com/Catsaurus/toDo/blob/master/application/views/pages/tasks.php#L16) (võte 1.3)
 * [Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele](https://github.com/Catsaurus/toDo/blob/master/asset/javascript/custom.js) (võte 1.4)
  * Ajax viited ([bookmarks](https://github.com/Catsaurus/toDo/blob/master/asset/javascript/custom.js#L16-L36)) (võte 1.7)
-
+ * Osa funktsionaalsust töötab ilma internetiühenduseta: [javascript](https://github.com/Catsaurus/toDo/blob/master/asset/javascript/custom.js#L95-L127) (võte 2.6)
 Funktsionaalsused
  * Settings (emaili ja passwordi muutmine)
 

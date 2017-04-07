@@ -24,7 +24,7 @@ Funktsionaalsused
  * Show tasks: - kuvab tänaseks/selleks nädalaks/edaspidiseks seatud toDo'sid
  * Add new task - toDO'de lisamine andmebaasi
 
-### 3. Etapp - 26.03
+### 3. Etapp - 26.03 (Punkte saadud 25.5)
 
  * [Interaktiivne ehk rakendusesisene abiinfo](https://github.com/Catsaurus/toDo/blob/master/application/views/pages/tasks.php#L10-L13) (võte 1.6)
  * Mitmekeelne kasutajaliides (võte 2.8) [Vahetamine](https://github.com/Catsaurus/toDo/blob/master/application/controllers/LanguageSwitcher.php), [laadimine](https://github.com/Catsaurus/toDo/blob/master/application/hooks/LanguageLoader.php) ja [nupud](https://github.com/Catsaurus/toDo/blob/master/application/views/templates/footer.php#L30-L33)

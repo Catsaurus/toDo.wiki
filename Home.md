@@ -39,6 +39,11 @@ Funktsionaalsused
 
 ### 4. Etapp - 09.04
  * Andmete surumine (võte 2.1)
+ * Leheosade hilisem laadimine (võte 1.5)
+
+Funktsionaalsus
+ * Võimalik kasutajal konto kustutada
+ * Sitemap
 
 ### 5. Etapp - 23.04
 

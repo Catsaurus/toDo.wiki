@@ -38,8 +38,8 @@ Funktsionaalsused
  * Pets table in database
 
 ### 4. Etapp - 09.04
- * Andmete surumine (võte 2.1)
- * Leheosade hilisem laadimine (võte 1.5)
+ * [Andmete surumine](https://github.com/Catsaurus/toDo/blob/master/asset/javascript/longPolling.js) (võte 2.1)
+ * [Leheosade hilisem laadimine](https://github.com/Catsaurus/toDo/blob/master/asset/javascript/PetLoader.js#L2-L37) (võte 1.5)
 
 Funktsionaalsus
  * Võimalik kasutajal konto kustutada

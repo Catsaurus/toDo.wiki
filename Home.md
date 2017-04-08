@@ -40,6 +40,7 @@ Funktsionaalsused
 ### 4. Etapp - 09.04
  * [Andmete surumine](https://github.com/Catsaurus/toDo/blob/master/asset/javascript/longPolling.js) (võte 2.1)
  * [Leheosade hilisem laadimine](https://github.com/Catsaurus/toDo/blob/master/asset/javascript/PetLoader.js#L2-L37) (võte 1.5)
+ * Autentimine ID kaardiga (võte 3.1)
 
 Funktsionaalsus
  * Võimalik kasutajal konto kustutada

@@ -45,6 +45,7 @@ Funktsionaalsused
 Funktsionaalsus
  * Võimalik kasutajal konto kustutada
  * Sitemap
+ * Parooli vahetamisel kontrollid
 
 ### 5. Etapp - 23.04
 

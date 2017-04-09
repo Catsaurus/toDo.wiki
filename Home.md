@@ -43,9 +43,9 @@ Funktsionaalsused
  * Autentimine ID kaardiga: [video kasutusest](https://drive.google.com/file/d/0B0JYIbIVm4auYVJfczdwY0hsNzQ/view?usp=sharing), [entrypoint](https://github.com/Catsaurus/toDo/blob/master/idlogin/index.php) ja [controller](https://github.com/Catsaurus/toDo/blob/master/application/controllers/IdLogin.php) (võte 3.1)
 
 Funktsionaalsus
- * Võimalik kasutajal konto kustutada
+ * Võimalik kustutada oma konto
  * Sitemap
- * Parooli vahetamisel kontrollid
+ * Parooli vahetamisel vana parooli kontroll ja uue parooli kahekordne sisestamine
 
 ### 5. Etapp - 23.04
 

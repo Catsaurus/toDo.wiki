@@ -41,11 +41,14 @@ Funktsionaalsused
  * [Andmete surumine](https://github.com/Catsaurus/toDo/blob/master/asset/javascript/longPolling.js) (võte 2.1)
  * [Leheosade hilisem laadimine](https://github.com/Catsaurus/toDo/blob/master/asset/javascript/PetLoader.js#L2-L37) (võte 1.5)
  * Autentimine ID kaardiga: [video kasutusest](https://drive.google.com/file/d/0B0JYIbIVm4auYVJfczdwY0hsNzQ/view?usp=sharing), [entrypoint](https://github.com/Catsaurus/toDo/blob/master/idlogin/index.php) ja [controller](https://github.com/Catsaurus/toDo/blob/master/application/controllers/IdLogin.php) (võte 3.1)
+ * [Pangalink](https://github.com/Catsaurus/toDo/commit/ac70b3738c16edda1b2076589bceff2bb9605ba3) (võte 2.2)
+ * [XML-põhiste keelte kooskasutus](https://github.com/Catsaurus/toDo/commit/50c72af7d1f358c6b546632fdee1c490320f3fa1) (võte 2.7)
 
 Funktsionaalsus
  * Võimalik kustutada oma konto
  * Sitemap
  * Parooli vahetamisel vana parooli kontroll ja uue parooli kahekordne sisestamine
+ * Võimalik valida endale tegelane
 
 ### 5. Etapp - 23.04
 

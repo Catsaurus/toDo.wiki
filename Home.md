@@ -37,7 +37,7 @@ Funktsionaalsused
  * Settings (emaili ja passwordi muutmine)
  * Pets table in database
 
-### 4. Etapp - 09.04
+### 4. Etapp - 09.04 (Punkte saadud 28)
  * [Andmete surumine](https://github.com/Catsaurus/toDo/blob/master/asset/javascript/longPolling.js) (võte 2.1)
  * [Leheosade hilisem laadimine](https://github.com/Catsaurus/toDo/blob/master/asset/javascript/PetLoader.js#L2-L37) (võte 1.5)
  * Autentimine ID kaardiga: [video kasutusest](https://drive.google.com/file/d/0B0JYIbIVm4auYVJfczdwY0hsNzQ/view?usp=sharing), [entrypoint](https://github.com/Catsaurus/toDo/blob/master/idlogin/index.php) ja [controller](https://github.com/Catsaurus/toDo/blob/master/application/controllers/IdLogin.php) (võte 3.1)
@@ -51,6 +51,11 @@ Funktsionaalsused
  * Võimalik valida endale tegelane
 
 ### 5. Etapp - 23.04
+ * 
+
+Funktsionaalsused
+ * Tänaste ülesannete hulgas kuvab ka eelnevalt lisatud korduvaid ülesandeid
+ * Punktide arvutamine
 
 ### 6. Etapp - 07.05
 

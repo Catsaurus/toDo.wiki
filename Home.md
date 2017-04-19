@@ -55,7 +55,8 @@ Funktsionaalsused
 
 Funktsionaalsused
  * Tänaste ülesannete hulgas kuvab ka eelnevalt lisatud korduvaid ülesandeid
- * Punktide arvutamine
+ * Punktide arvutamine: 2p tänase ülesande, 3p järgneva nädala ülesande, 4p kaugema tuleviku ülesande eest. Varem tegemata jäetud ülesande eest 1p. Iga möödunud tähtajaga ülesande eest kord ööpäevas -5p.
+ * Ülesannete kustutamine
 
 ### 6. Etapp - 07.05
 

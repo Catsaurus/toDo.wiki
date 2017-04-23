@@ -51,7 +51,7 @@ Funktsionaalsused
  * Võimalik valida endale tegelane
 
 ### 5. Etapp - 23.04
- * 
+ * [CDN failide test](https://github.com/Catsaurus/toDo/commit/73a8f23eea6f3c4da23f2d32598d630ecc67f711) (võte 1.9)
 
 Funktsionaalsused
  * Tänaste ülesannete hulgas kuvab ka eelnevalt lisatud korduvaid ülesandeid

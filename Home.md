@@ -59,5 +59,6 @@ Funktsionaalsused
  * Ülesannete kustutamine
 
 ### 6. Etapp - 07.05
+ * [Automaattestid](https://github.com/Catsaurus/toDo/wiki/Automaattestid) (võte 3.3)
 
 ### 7. Etapp - 21.05

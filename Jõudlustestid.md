@@ -1,4 +1,6 @@
-Jõudlustestid tegime [Blazemeter](https://www.blazemeter.com/)'iga. Test kestis 18 minutit ja 20 virtuaalset kasutajat tegid iga 10 sekundi järel seisundit mitte muutva tegevuse.
+Jõudlustestid tegime [Blazemeter](https://www.blazemeter.com/)'iga. 
+Seal sai tehtud jMeteri tüüpi teste. Blazemeteri Chrome'i laiendusega salvestatud sammudest koostati jMeteri skript, mis seal ka jooksutati.
+Test kestis 18 minutit ja 20 virtuaalset kasutajat tegid iga 10 sekundi järel seisundit mitte muutva tegevuse.
 
 ## Kokkuvõte
 

@@ -18,4 +18,4 @@ Minuti aja jooksul tõusis kasutajate arv lineaarselt 20 peale.
 
 ## Peale optimeerimist
 
-[![g3](https://raw.githubusercontent.com/Catsaurus/toDo/master/j%C3%B5udlustestid/g3.jpg)](https://raw.githubusercontent.com/Catsaurus/toDo/master/j%C3%B5udlustestid/g3.jpg)
+[![g3](https://raw.githubusercontent.com/Catsaurus/toDo/master/j%C3%B5udlustestid/g3%20(2).jpg)](https://raw.githubusercontent.com/Catsaurus/toDo/master/j%C3%B5udlustestid/g3%20(2).jpg)

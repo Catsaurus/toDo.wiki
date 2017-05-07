@@ -22,7 +22,7 @@ Tehtud lahendused:
    * muudele failidele, kaasa arvatud .css ja .js failid, üks päev
 
  Pingdom soovitas siin panna kõigele vähemalt üks nädal, aga kuna plaanis on veel rakenduses muudatusi läbi viia, otsustasime panna lühema aja, et kasutaja ei peaks ootama tervet nädalat, kuni uus versioon kasutatavaks muutub, kui tal vahemälus teine on. Selle tõttu jäi ka selle osa tulemus nõrgemaks ja tõmbas üldist skoori alla. Kui rakendus saab arendusjärgust välja, võib sinna panna pikema ajavahemiku, sest muudatusi ei teki nii tihti.
- * Ühendasime CSS ja Javascripti failid (mis ei ole raamistikust) kokku üheks [failiks](https://github.com/Catsaurus/toDo/blob/17ac961a920c4b52fa92b5cd16f05ae9ede6f890/asset/javascript/custom.js#L202-L321)
+ * Ühendasime CSS ja Javascripti failid (mis ei ole raamistikust) kokku üheks [failiks](https://github.com/Catsaurus/toDo/blob/17ac961a920c4b52fa92b5cd16f05ae9ede6f890/asset/javascript/custom.js#L202-L321) Suuremas projektis on hea, kui need on eraldi failides, et struktuur oleks selge ja arendajatele loogiline. Siis hiljem võiks need mingi bundleriga ühendada enne üles laadimist. Kuna meil on nii väike projekt, siis otsustsime need lihtsalt ühte faili kokku panna.
  * Lisasime .htaccess faili [Vary: Accept-Encoding mooduli](https://github.com/Catsaurus/toDo/blob/master/asset/.htaccess#L14-L18)
 
 

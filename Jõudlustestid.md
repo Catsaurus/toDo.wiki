@@ -17,5 +17,6 @@ Minuti aja jooksul tõusis kasutajate arv lineaarselt 20 peale.
 [![g2](https://raw.githubusercontent.com/Catsaurus/toDo/master/j%C3%B5udlustestid/g2.jpg)](https://raw.githubusercontent.com/Catsaurus/toDo/master/j%C3%B5udlustestid/g2.jpg)
 
 ## Peale optimeerimist
+Orantž joon on enne ja sinine pärast optimeerimist.
 
 [![g3](https://raw.githubusercontent.com/Catsaurus/toDo/master/j%C3%B5udlustestid/g3%20(2).jpg)](https://raw.githubusercontent.com/Catsaurus/toDo/master/j%C3%B5udlustestid/g3%20(2).jpg)

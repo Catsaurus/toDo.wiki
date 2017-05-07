@@ -61,5 +61,10 @@ Funktsionaalsused
 ### 6. Etapp - 07.05
  * Automaattestide [kood](https://github.com/Catsaurus/toDo/tree/master/tests) ja [tulemus](https://github.com/Catsaurus/toDo/wiki/Automaattestid) (võte 3.3)
  * [Optimeerimine](https://github.com/Catsaurus/toDo/wiki/Optimeerimine) (võte 3.2)
+ * [Jõudlustestid](https://github.com/Catsaurus/toDo/wiki/J%C3%B5udlustestid) (võte 3.4)
+
+Funktsionaalsused
+* Punktid mõjutavad looma olemasolekut
+* Punkte visualiseerib progress bar
 
 ### 7. Etapp - 21.05

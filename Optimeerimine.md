@@ -1,3 +1,4 @@
+Kasutasime päringute arvu ja mahu piiramiseks online testi Pingdom. https://tools.pingdom.com/
 Testid jooksutati esialgu pealehel enne sisse logimist (todo.cs.ut.ee), esialgsed tulemused:
 
 ![enne](https://raw.githubusercontent.com/Catsaurus/toDo/master/wikipics/before1.png)

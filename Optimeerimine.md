@@ -31,3 +31,14 @@ Tulemused pärast muudatusi:
 ![pärast](https://raw.githubusercontent.com/Catsaurus/toDo/master/wikipics/after1.png)
 
 ![pärast2](https://raw.githubusercontent.com/Catsaurus/toDo/master/wikipics/after2.png)
+
+
+Seejärel jooksutasime pingdomit ka todo.cs.ut.ee/index.php/tasks lehel. Selleks tegime väikse hacki, login lehe algul, kus kontrollisime, kas path sisaldab "testlogin=1" ja siis logisime kasutaja automaatselt selleks tehtud testkasutajasse sisse. Hiljem eemaldasime selle koodi, kuna see on turvaauk.
+Ka tasks leht oli pärast muudatusi üpris hea optimeeringuga ja uusi muudatusi vaja teha polnud.
+ * Leverage browser caching jäi nimelt sellele kujule, kuna arendusjärgus teeme vahepeal muudatusi tihemini kui kord nädalas
+ * Remove query strings from static resources on Facebookiga seotud ja pole meie projekti osade kohta
+ * Serve static content from a cookieless domain soovib, et kaotaksime ära küpsised.
+
+Tulemus tasks lehel:
+
+![pärast3](https://raw.githubusercontent.com/Catsaurus/toDo/master/wikipics/after3.png)

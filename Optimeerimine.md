@@ -1,7 +1,10 @@
 Testid jooksutati esialgu pealehel enne sisse logimist (todo.cs.ut.ee), esialgsed tulemused:
 
 ![enne](https://raw.githubusercontent.com/Catsaurus/toDo/master/wikipics/before1.png)
+
+
 ![enne2](https://raw.githubusercontent.com/Catsaurus/toDo/master/wikipics/before2.png)
+
 
 Tulemused pärast parandusi:
 
@@ -18,8 +21,9 @@ Pingdomi soovitused:
  * Combine external CSS
 
 Tehtud lahendused:
- * Vahemälus olevatele failidele panime tähtajad järgmiselt:
- ** pildifailidele üks nädal
- ** muudele failidele, kaasa arvatud .css ja .js failid, üks päev
+ * Vahemälus olevatele failidele panime tähtajad [järgmiselt](https://github.com/Catsaurus/toDo/blob/master/asset/.htaccess#L1-L12):
+   * pildifailidele üks nädal
+   * muudele failidele, kaasa arvatud .css ja .js failid, üks päev
+
  Pingdom soovitas siin panna kõigele vähemalt üks nädal, aga kuna plaanis on veel rakenduses muudatusi läbi viia, otsustasime panna lühema aja, et kasutaja ei peaks ootama tervet nädalat, kuni uus versioon kasutatavaks muutub, kui tal vahemälus teine on. Selle tõttu jäi ka selle osa tulemus nõrgemaks ja tõmbas üldist skoori alla. Kui rakendus saab arendusjärgust välja, võib sinna panna pikema ajavahemiku, sest muudatusi ei teki nii tihti.
  * 

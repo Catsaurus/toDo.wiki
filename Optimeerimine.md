@@ -1,0 +1,25 @@
+Testid jooksutati esialgu pealehel enne sisse logimist (todo.cs.ut.ee), esialgsed tulemused:
+
+![enne](https://raw.githubusercontent.com/Catsaurus/toDo/master/wikipics/before1.png)
+![enne2](https://raw.githubusercontent.com/Catsaurus/toDo/master/wikipics/before2.png)
+
+Tulemused pärast parandusi:
+
+
+
+Laadimisaeg varieerus +-0.4 sekundit erinevatel jooksutamistel, sel pildil on üks madalamaid
+
+"Avoid bad requests" probleem (C hindega, keskel) oli väike bugi, kus svg faili oli kohalik path sisse jäänud. [fix](https://github.com/Catsaurus/toDo/commit/17ac961a920c4b52fa92b5cd16f05ae9ede6f890#diff-7a26fbe7135d36ccb8005285aee23cb3)
+
+Pingdomi soovitused:
+ * Leverage browser caching - lisada kehtivuse tähtaeg vahemälus olevatele failidele. 
+ * Combine external Javascript
+ * Specify a Vary: Accept-Encoding header
+ * Combine external CSS
+
+Tehtud lahendused:
+ * Vahemälus olevatele failidele panime tähtajad järgmiselt:
+ ** pildifailidele üks nädal
+ ** muudele failidele, kaasa arvatud .css ja .js failid, üks päev
+ Pingdom soovitas siin panna kõigele vähemalt üks nädal, aga kuna plaanis on veel rakenduses muudatusi läbi viia, otsustasime panna lühema aja, et kasutaja ei peaks ootama tervet nädalat, kuni uus versioon kasutatavaks muutub, kui tal vahemälus teine on. Selle tõttu jäi ka selle osa tulemus nõrgemaks ja tõmbas üldist skoori alla. Kui rakendus saab arendusjärgust välja, võib sinna panna pikema ajavahemiku, sest muudatusi ei teki nii tihti.
+ * 

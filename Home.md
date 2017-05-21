@@ -68,3 +68,11 @@ Funktsionaalsused
 * Punkte visualiseerib progress bar
 
 ### 7. Etapp - 21.05
+
+Bugid
+ * Andmebaasis user_pets tabelis polnud enne pets funktsionaalsuse lisamist tehtud kasutajatel main pet'i. Lahenduseks lisasime need andmebaasi järgneva SQL query'ga: 
+INSERT INTO user_pets (user_id, pet_id)
+SELECT users.id, users.main_pet
+FROM `users` LEFT JOIN user_pets ON users.id = user_pets.user_id and users.main_pet = user_pets.pet_id
+WHERE user_pets.user_id IS NULL
+ * Andmebaasis user_pets tabelis olid kasutajad, keda enam ei eksisteeri.

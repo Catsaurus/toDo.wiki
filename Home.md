@@ -70,9 +70,5 @@ Funktsionaalsused
 ### 7. Etapp - 21.05
 
 Bugid
- * Andmebaasis user_pets tabelis polnud enne pets funktsionaalsuse lisamist tehtud kasutajatel main pet'i. Lahenduseks lisasime need andmebaasi järgneva SQL query'ga: 
-INSERT INTO user_pets (user_id, pet_id)
-SELECT users.id, users.main_pet
-FROM `users` LEFT JOIN user_pets ON users.id = user_pets.user_id and users.main_pet = user_pets.pet_id
-WHERE user_pets.user_id IS NULL
- * Andmebaasis user_pets tabelis olid kasutajad, keda enam ei eksisteeri. Lahenduseks eemaldasime tabelist olematud kasutajad ja lisasime deleteUser protseduurile rea ka selle tabeli puhastamiseks.
+ * Andmebaasis user_pets tabelis polnud enne pets funktsionaalsuse lisamist tehtud kasutajatel main pet'i. Lahenduseks lisasime need andmebaasi [SQL query'ga.](https://github.com/Catsaurus/toDo/blob/master/application/database_structure.sql#L549-L552)
+ * Andmebaasis user_pets tabelis olid kasutajad, keda enam ei eksisteeri. Lahenduseks eemaldasime tabelist olematud kasutajad. Selleks [leidsime vastavad id'd](https://github.com/Catsaurus/toDo/blob/master/application/database_structure.sql#L555-L559) ja [kustutasime](https://github.com/Catsaurus/toDo/blob/master/application/database_structure.sql#L561) need. Lisasime ka [deleteUser](https://github.com/Catsaurus/toDo/blob/master/application/database_structure.sql#L539-544) protseduurile rea, et seda tulevikus ei juhtuks.

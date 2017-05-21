@@ -72,3 +72,4 @@ Funktsionaalsused
 Bugid
  * Andmebaasis user_pets tabelis polnud enne pets funktsionaalsuse lisamist tehtud kasutajatel main pet'i. See tähendab, et rakenduses Pets/Loomad lehel polnud enda loomade all ühtegi või vähem, kui vaja. Lahenduseks lisasime need andmebaasi [SQL query'ga.](https://github.com/Catsaurus/toDo/blob/master/application/database_structure.sql#L549-L552)
  * Andmebaasis user_pets tabelis olid kasutajad, keda enam ei eksisteeri. Lahenduseks eemaldasime tabelist olematud kasutajad. Selleks [leidsime vastavad id'd](https://github.com/Catsaurus/toDo/blob/master/application/database_structure.sql#L555-L559) ja [kustutasime](https://github.com/Catsaurus/toDo/blob/master/application/database_structure.sql#L561) need. Lisasime ka [deleteUser](https://github.com/Catsaurus/toDo/blob/master/application/database_structure.sql#L539-L544) protseduurile rea, et seda tulevikus ei juhtuks.
+* About lehel jääb nüüd footer alati lehe alaosasse.
